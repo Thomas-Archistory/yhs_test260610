@@ -1,0 +1,6 @@
+{
+  "name": "Food Recommendation & Calorie Estimator",
+  "description": "An MVP app that recommends 3 menu options based on user preferences and estimates calories from food photos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
